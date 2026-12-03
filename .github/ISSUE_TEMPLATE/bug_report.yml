@@ -17,7 +17,7 @@ body:
       label: Steps to reproduce
       description: Include the module target, command, or browser action that triggers the issue.
       placeholder: |
-        1. Run `go run .`
+        1. Run `make serve`
         2. Open `http://localhost:4173/#target=golang.org%2Fx%2Ftools%40latest`
         3. ...
     validations:

@@ -2,13 +2,11 @@
 
 ## Supported Versions
 
-go.mod Lens is currently pre-1.0. Security fixes target `main` and the latest tagged release once releases exist.
+Security fixes target `main` and the [latest tagged release](https://github.com/amer8/gomod-lens/releases/latest).
 
 ## Reporting a Vulnerability
 
-Please do not open a public issue with exploit details.
-
-Use GitHub private vulnerability reporting for this repository if it is enabled. If private reporting is not available, open a minimal public issue titled "Security contact request" without sensitive details, and the maintainer can arrange a private channel.
+Report vulnerabilities through the [private vulnerability reporting form](https://github.com/amer8/gomod-lens/security/advisories/new).
 
 Helpful reports include:
 
